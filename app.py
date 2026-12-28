@@ -1,9 +1,10 @@
-from flask import Flask py
+from flask import Flask
 
 app = Flask(__name__)
 
-@app.route("/")
+@app.route('/')
 def home():
-    return"Hello! Welcome to the Cloud Computing Lab."
-if __name__=="__main__":
-    app.run(host="0.0.0.0",port = 5000)
+    return "Web Service is Running Successfully!"
+
+if __name__ == '__main__':
+    app.run()
